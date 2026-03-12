@@ -1,0 +1,83 @@
+<div *ngIf="issue; else loading">
+
+<h2 class="text-center">Issue Details</h2>
+
+<table class="table table-bordered mt-3">
+
+<tr>
+<th>ID</th>
+<td>{{issue.id}}</td>
+</tr>
+
+<tr>
+<th>Title</th>
+<td>{{issue.title}}</td>
+</tr>
+
+<tr>
+<th>Description</th>
+<td>{{issue.description}}</td>
+</tr>
+
+<tr>
+<th>Status</th>
+<td>{{issue.status}}</td>
+</tr>
+
+<tr>
+<th>Priority</th>
+<td>{{issue.priority}}</td>
+</tr>
+
+<tr>
+<th>Created</th>
+<td>{{issue.createdAt | date:'medium'}}</td>
+</tr>
+
+</table>
+<h4 class="mt-4">Upload Attachment</h4>
+
+<div class="mb-3">
+  <input
+    type="file"
+    class="form-control"
+    (change)="onFileSelected($event)"
+    multiple
+  >
+</div>
+
+<button
+  class="btn btn-success"
+  (click)="uploadFiles()"
+>
+Upload
+</button>
+
+<h4 class="mt-4">Attachments</h4>
+
+<ul *ngIf="issue.attachments?.length">
+
+<li *ngFor="let file of issue.attachments">
+
+{{file.fileName}}
+
+<a
+class="btn btn-sm btn-primary ms-2"
+[href]="'http://localhost:8080/api/attachments/' + file.id + '/download'"
+target="_blank">
+
+Download
+
+</a>
+
+</li>
+
+</ul>
+
+</div>
+
+<ng-template #loading>
+<div class="text-center mt-4">
+Loading issue...
+</div>
+</ng-template>

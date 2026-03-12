@@ -1,0 +1,23 @@
+.container{
+  text-align:center;
+  margin-top:40px;
+}
+
+.button-group{
+  margin:20px;
+}
+
+button{
+  padding:10px 20px;
+  margin:10px;
+  font-size:16px;
+  cursor:pointer;
+  background-color:#1976d2;
+  color:white;
+  border:none;
+  border-radius:5px;
+}
+
+button:hover{
+  background-color:#0d47a1;
+}

@@ -1,0 +1,80 @@
+<h2>Create Issue</h2>
+
+<form #issueForm="ngForm" (ngSubmit)="createIssue(issueForm)">
+
+<label>Title</label>
+<input
+ type="text"
+ name="title"
+ [(ngModel)]="issue.title"
+ required
+ #title="ngModel"
+ class="form-control"
+/>
+
+<div *ngIf="title.invalid && title.touched" class="text-danger">
+Title is required
+</div>
+
+<br>
+
+<label>Description</label>
+<textarea
+ name="description"
+ [(ngModel)]="issue.description"
+ required
+ minlength="10"
+ #description="ngModel"
+ class="form-control">
+</textarea>
+
+<div *ngIf="description.invalid && description.touched" class="text-danger">
+
+<div *ngIf="description.errors?.['required']">
+Description is required
+</div>
+
+<div *ngIf="description.errors?.['minlength']">
+Description must be at least 10 characters
+</div>
+
+</div>
+
+<br>
+
+<label>Priority</label>
+<select
+ name="priority"
+ [(ngModel)]="issue.priority"
+ class="form-control"
+ required>
+<option value="">Select Priority</option>
+<option value="LOW">LOW</option>
+<option value="MEDIUM">MEDIUM</option>
+<option value="HIGH">HIGH</option>
+</select>
+
+<br>
+
+<label>Status</label>
+<select
+ name="status"
+ [(ngModel)]="issue.status"
+ class="form-control"
+ required>
+<option value="">Select Status</option>
+<option value="OPEN">OPEN</option>
+<option value="IN_PROGRESS">IN_PROGRESS</option>
+<option value="CLOSED">CLOSED</option>
+</select>
+
+<br>
+
+<button
+ type="submit"
+ class="btn btn-success"
+ [disabled]="issueForm.invalid">
+Create Issue
+</button>
+
+</form>

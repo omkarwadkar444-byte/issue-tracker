@@ -1,0 +1,41 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+
+    <a class="navbar-brand">Issue Tracker</a>
+
+    <div class="navbar-nav">
+
+     <a class="nav-link" routerLink="/issues" routerLinkActive="active">
+  View Issues
+</a>
+
+<a class="nav-link" routerLink="/issues/new" routerLinkActive="active">
+  Create Issue
+</a>
+
+    </div>
+
+    <div class="d-flex">
+
+      <input
+        type="number"
+        [(ngModel)]="issueId"
+        placeholder="Issue ID"
+        class="form-control me-2"
+        style="width:120px"
+      >
+
+      <button class="btn btn-warning" (click)="findIssue()">
+        Find
+      </button>
+
+    </div>
+
+  </div>
+</nav>
+
+<div class="container mt-4">
+
+  <router-outlet></router-outlet>
+
+</div>
