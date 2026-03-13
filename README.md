@@ -120,22 +120,18 @@ http://localhost:4200
 
 ---
 
-# screenshots
+## Screenshots
 
-## Issue List Page
-
+### Issue List Page
 ![Issue List](screenshots/issue-list.png)
 
-## Create Issue Page
-
+### Create Issue Page
 ![Create Issue](screenshots/create-issue.png)
 
-## Issue Details Page
-
+### Issue Details Page
 ![Issue Details](screenshots/issue-details.png)
 
-## Swagger API Documentation
-
+### Swagger API Documentation
 ![Swagger](screenshots/swagger.png)
 
 ---
