@@ -120,7 +120,7 @@ http://localhost:4200
 
 ---
 
-# Screenshots
+# screenshots
 
 ## Issue List Page
 
