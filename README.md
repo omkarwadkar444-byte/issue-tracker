@@ -123,16 +123,16 @@ http://localhost:4200
 ## Screenshots
 
 ### Issue List Page
-![Issue List](screenshots/issue-list.png)
+![Issue List](screenshots/issue-list.PNG)
 
 ### Create Issue Page
-![Create Issue](screenshots/create-issue.png)
+![Create Issue](screenshots/create-issue.PNG)
 
 ### Issue Details Page
-![Issue Details](screenshots/issue-details.png)
+![Issue Details](screenshots/issue-details.PNG)
 
 ### Swagger API Documentation
-![Swagger](screenshots/swagger.png)
+![Swagger](screenshots/swagger.PNG)
 
 ---
 
